@@ -17,4 +17,5 @@ https://drive.google.com/drive/folders/1Bre2q0bGgXQuQlYaYDMvwstpvtHLmcgX
 
 ## Install
 * [Install](https://github.com/WannaSleep3254/OrangePi5/wiki/Install)
+* [Install|Install]
 
