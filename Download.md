@@ -3,8 +3,8 @@ http://www.orangepi.org/html/hardWare/computerAndMicrocontrollers/service-and-su
 ![image](https://github.com/WannaSleep3254/OrangePi5/assets/31496296/29885503-915f-4e58-93ae-35635334c06e)
 
 
-## Ubuntu
+## Ubuntu Image
 https://drive.google.com/drive/folders/1i5zQOg1GIA4_VNGikFl2nPM0Y2MBw2M0
 
-## Manual
+## User Manual
 https://drive.google.com/drive/folders/1Bre2q0bGgXQuQlYaYDMvwstpvtHLmcgX
