@@ -9,3 +9,4 @@ https://drive.google.com/drive/folders/1i5zQOg1GIA4_VNGikFl2nPM0Y2MBw2M0
 
 ## User Manual
 https://drive.google.com/drive/folders/1Bre2q0bGgXQuQlYaYDMvwstpvtHLmcgX
+![image](https://github.com/WannaSleep3254/OrangePi5/assets/31496296/f178014f-b95a-47ac-806d-8ab59e4346f1)
