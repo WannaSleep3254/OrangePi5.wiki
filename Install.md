@@ -13,6 +13,10 @@ Usage | Name | Link
 ## Boot for NVME SSD
 
 
+# SWAP memory
+https://www.youtube.com/watch?v=rFThevJKU10
+
+
 
 
 
