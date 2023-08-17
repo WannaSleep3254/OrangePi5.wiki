@@ -15,7 +15,16 @@ Usage | Name | Link
 
 # SWAP memory
 https://www.youtube.com/watch?v=rFThevJKU10
+``` bash
+free -h
+swapon --show
+nano /etc/default/orangepi-zram-config 
+ifconfig 
+reboot 
+free -h
+swapon --show
 
+```
 
 
 
