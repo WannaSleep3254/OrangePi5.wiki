@@ -15,15 +15,20 @@ Usage | Name | Link
 
 # SWAP memory
 https://www.youtube.com/watch?v=rFThevJKU10
+1. check swap-memory
 ``` bash
 free -h
 swapon --show
+```
+2. change zram-config
+```Bash
 nano /etc/default/orangepi-zram-config 
-ifconfig 
+```
+3. reboot & check swap-memory
+```
 reboot 
 free -h
 swapon --show
-
 ```
 
 
