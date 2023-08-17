@@ -25,7 +25,7 @@ swapon --show
 nano /etc/default/orangepi-zram-config 
 ```
 3. reboot & check swap-memory
-```
+```Shell
 reboot 
 free -h
 swapon --show
